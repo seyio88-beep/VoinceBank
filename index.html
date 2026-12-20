@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover and explore community-made voicebanks on VoinceBank.">
+  <meta name="theme-color" content="#1457d9">
+  <title>VoinceBank — Find your voice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="VoinceBank home">
+      <span class="brand-mark" aria-hidden="true">V</span>
+      <span>Voince<span class="brand-accent">Bank</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#library">Library</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#submit">Submit a voicebank <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> THE COMMUNITY VOICEBANK LIBRARY</span>
+        <h1>Find the voice<br>for your <span>next creation.</span></h1>
+        <p class="hero-copy">Explore original voicebanks made for music, creativity and experimentation. Your next sound starts here.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#library">Explore library <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="#submit">Share a voicebank</a>
+        </div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✦</span> Made for creators, powered by the community.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-glow"></div>
+        <div class="sound-card sound-card-back"><span>♪</span><i></i><i></i><i></i><i></i></div>
+        <div class="sound-card sound-card-front">
+          <div class="sound-card-top"><span class="sound-dot"></span><span>VOICE / 001</span><span>•••</span></div>
+          <div class="waveform"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+          <div class="sound-card-bottom"><strong>Your sound.</strong><span>Your style.</span></div>
+        </div>
+        <div class="floating-chip chip-one">♫ &nbsp; Create something</div>
+        <div class="floating-chip chip-two">✧ &nbsp; Discover voices</div>
+      </div>
+    </section>
+
+    <section class="library-section section-wrap" id="library">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE COLLECTION</span><h2>Explore the library</h2><p>Find a voicebank to bring your ideas to life.</p></div>
+        <span class="library-count" id="library-count">0 voicebanks</span>
+      </div>
+      <label class="search-box" for="voice-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="voice-search" type="search" placeholder="Search voicebanks..." autocomplete="off">
+        <kbd>SEARCH</kbd>
+      </label>
+      <div class="voicebank-grid" id="voicebank-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state">
+        <div class="empty-icon" aria-hidden="true">♫</div>
+        <h3>The library is warming up.</h3>
+        <p>No voicebanks have been published yet. Check back soon, or be the first to share one.</p>
+        <a class="button button-primary" href="#submit">Submit a voicebank <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="submit-section" id="submit">
+      <div class="submit-inner">
+        <div><span class="eyebrow eyebrow-light">GROW THE COMMUNITY</span><h2>Have a voice to share?</h2><p>We welcome original voicebank submissions from creators. Submissions will be reviewed before they appear in the public library.</p></div>
+        <a class="button button-white" href="mailto:voincebank@example.com?subject=VoinceBank%20submission%20enquiry">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="submit-note">Submission email is a placeholder for now. The online submission system is coming in a future update.</p>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-symbol" aria-hidden="true">V.</div>
+      <div><span class="eyebrow">ABOUT VOINCEBANK</span><h2>A home for original voices.</h2><p>VoinceBank is a community-focused place to discover and share original voicebanks. We want to make it easier for creators to find new sounds and for voicebank makers to share their work.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#home"><span class="brand-mark">V</span><span>Voince<span class="brand-accent">Bank</span></span></a>
+    <span>Made for creators. © <span id="year"></span> VoinceBank</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>
