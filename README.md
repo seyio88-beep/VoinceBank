@@ -10,16 +10,53 @@ Unoriginal Voicebanks
 
 ## How to use these Voicebanks?
 
- In (any number) Easy steps. You can use these vocaloids anywhere.
+ In Easy steps. You can use these vocaloids anywhere.
 
  ## ON MOBILE
- (insert text here)
+Open VoinceBank in your browser.
+
+Browse the available voicebanks.
+
+Choose a voicebank and check its compatibility.
+
+Download it if your device and browser support the file.
+
+Extract the ZIP file using your device's file manager if necessary.
+
+Transfer or import the files into compatible vocal software, if supported.
+
+Note: Not every voicebank or vocal synthesis program supports mobile devices.
 
  ## ON COMPUTER
+Browse the VoinceBank library.
 
- (insert text here)
+Choose a voicebank you want to use.
+
+Open its listing and read the description and licence.
+
+Download the voicebank using its official download link.
+
+Extract the downloaded ZIP file if necessary.
+
+Open your compatible vocal synthesis software.
+
+Follow the voicebank creator's installation instructions.
+
+Select the voicebank in your software and start creating!
+
 
  ## ON TABLET
 
- (insert text here)
- 
+Open VoinceBank in your browser.
+
+Find a voicebank you like.
+
+Check its software and device requirements.
+
+Download the voicebank.
+
+Extract the files if necessary.
+
+Import or install it using compatible vocal software.
+
+Note: Compatibility depends on the voicebank and the software you're using.
